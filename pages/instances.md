@@ -2,6 +2,8 @@
 
 从日常业务瓶颈看解决方向；系统实例仅作参照，欢迎交流想法。与官网 [instances.html](https://www.ditalk.tech/instances.html) 同口径。
 
+> 线上体验为移动端 H5，建议用手机浏览器打开。
+
 | 系统 | 功能范围 | 线上体验 | 详情 |
 |---|---|---|---|
 | 商城系统 | 商品、订单、售后、营销与数据看板 | [体验](https://mall.app.ditalk.tech/#/) | [mall.md](mall.md) |

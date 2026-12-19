@@ -23,6 +23,6 @@
 
 ## 入口
 
-- [线上体验](https://bridge.app.ditalk.tech/#/)
+- [线上体验](https://bridge.app.ditalk.tech/#/)（移动端 H5，建议用手机浏览器打开）
 
 说说你的想法 → [联系页](https://www.ditalk.tech/contact.html)
