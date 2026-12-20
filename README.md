@@ -24,6 +24,10 @@
 
 > 线上体验为移动端 H5，建议用手机浏览器打开。
 
+| ![商城移动端首页](assets/img/mall/C01-home.jpg) | ![点单系统菜单页](assets/img/dessert/C03-menu.jpg) | ![厂房租赁移动端首页](assets/img/factora/H01-home.jpg) | ![信息撮合移动端首页](assets/img/bridge/H01-home.jpg) | ![园区工单移动端首页](assets/img/workorder/H01-home.jpg) |
+|---|---|---|---|---|
+| [商城系统](pages/mall.md) | [多门店点单系统](pages/dessert.md) | [厂房租赁系统](pages/factora.md) | [信息撮合系统](pages/bridge.md) | [园区工单系统](pages/workorder.md) |
+
 | 系统 | 一句话定位 | 线上体验 | 详情 |
 |---|---|---|---|
 | 商城系统 | 商品、订单、售后、营销与数据看板 | [体验](https://mall.app.ditalk.tech/#/) | [mall.md](pages/mall.md) |
@@ -51,5 +55,5 @@
 
 ## 沟通
 
-| ![微信二维码](assets/img/wechat-qr.jpg) | **优先加微信**——扫码添加，直接在微信里说出你的问题：做什么生意、眼下哪块卡。不方便加微信，可发邮件到 [weidixian@126.com](mailto:weidixian@126.com)，看到就会回。站点：[www.ditalk.tech](https://www.ditalk.tech)（[联系页](https://www.ditalk.tech/contact.html)，仓库内见[联系页副本](pages/contact.md)） |
+| ![微信二维码](assets/wechat-qr.jpg) | **优先加微信**——扫码添加，直接在微信里说出你的问题：做什么生意、眼下哪块卡。不方便加微信，可发邮件到 [weidixian@126.com](mailto:weidixian@126.com)，看到就会回。站点：[www.ditalk.tech](https://www.ditalk.tech)（[联系页](https://www.ditalk.tech/contact.html)，仓库内见[联系页副本](pages/contact.md)） |
 |---|---|
